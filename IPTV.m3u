@@ -93,18 +93,18 @@ https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8
 #EXTINF:-1 ,Madani Tv
 https://tvsen7.aynaott.com/MadaniTV/tracks-v1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="https://img.platform.wurl.dev/channel/1143/lg/d69ea1/LG-Logo-PNG-100x100_v2.png" tvg-logo-small="https://img.platform.wurl.dev/channel/1143/lg/d69ea1/LG-Logo-PNG-100x100_v2.png" ,WeatherSpy
-https://9d6abd53.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYXVfV2VhdGhlclNweV9ITFM/playlist.m3u8
+#EXTINF:-1 ,Quran Tv
+https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
 #EXTINF:-1 ,BTV
 https://nkafmbewiff.gpcdn.net/tile_2/1080p.m3u8
-#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99992306/600x200.png?type=white_cropped" tvg-logo-small="https://image.xumo.com/v1/channels/channel/99992306/600x200.png?type=white_cropped" ,True Crime
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992306&ads.xumo_streamId=99992306&ads.channelId=99992306&ads.ad_tag_id=20164&ads.csid=lgchannels_ca_filmrisetruecrime_ssai&ads.channelName=filmrisetruecrime_ca&ads.xumo_contentName=FilmRiseCA&ads.xumo_contentId=1082&ads.xumo_providerName=FilmRiseCA&ads.xumo_providerId=1082&ads.content_category=IAB1-7&ads.content_genre=entertainment&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads.livestream=0&ads.prodq=1&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
+#EXTINF:-1 ,Ashraq Documentary
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/asharqdiscoverypublish/asharqd_480p/chunks_dvr.m3u8
 #EXTINF:-1 ,BTV Chattogram
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 ,Forensic Files
-https://d3is52sgpnlx4c.cloudfront.net/10901/88885516/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885516
-#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99982009/600x200.png?type=white_cropped" tvg-logo-small="https://image.xumo.com/v1/channels/channel/99982009/600x200.png?type=white_cropped" ,FilmRise True Crime
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99982009&ads.xumo_streamId=99982009&ads.channelId=99982009&ads.ad_tag_id=40040&ads.csid=lgchannels_at_filmrisetruecrimeca_ssai&ads.channelName=filmrisetruecrime_at&ads.xumo_contentName=filmrisetruecrimeca&ads.xumo_contentId=2070&ads.xumo_providerName=filmrisetruecrimeca&ads.xumo_providerId=2070&ads.content_category=IAB1-7&ads.content_genre=Crime%2520TV&ads.content_language=de&ads.content_rating=fsf-16&ads.coppa=0&ads.livestream=0&ads.prodq=1&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
+#EXTINF:-1 ,BBC Earth
+https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/ts-us-w2-n2/playlist/amg00793-bbcstudios-bbcearta-lgus/cb573d1e786c678f9bd43d6fcef04382847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8764cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7fae90e10d069a0b4011cc17e10fa83439fd501e9d3d00a8312d373f2419c9bf788db41d0e4ef598d6f77a02022405fbdc213b1c853b1d69b6d3c8f795a297437c790e335caa1e43d277debf6cac505b5739cc84d290146e935c8054de3dd4bd31b4d0fca325a8dff082b18b7cd5a2e03a8e4ab8bc1f852d769d6adf3d47f7098b94136178925ef2b253c9fead854aaf755c7e66dd5ef292a31cec711c0ddaad5bbf9cd6b8c35c6c2c39d3f6947774b57d50aecc93b9b61f6509ce33f6d1c414da69f15e383da553f2b0fa5884cdb1e1ef68aded3915e759a2e4b1adb61df5a176583613f2bab7eafe84906e311038b3132ec4b75d1128edf02c1e78ab5486bcf9dad24d860e0b206d78c728a652e560fb6b2611f724573d4e1711e721ee740f7d8deee670362baa32d9f0eee88b05f14045f09219106365aa158094268f573/64/1920x1080_6046040/index.m3u8
+#EXTINF:-1 ,CNA Originals
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist480p.m3u8
 #EXTINF:0 ,BTV News
 https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
 #EXTINF:-1 ,Channel 9
@@ -121,24 +121,24 @@ https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index_2.m3u8
 #EXTINF:-1 ,Channel S
 https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8
-#EXTINF:-1 ,Channel S uk
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
-#EXTINF:-1 ,ion tv
-https://app.ncare.live/live-orgin/iontvuk.stream/live-orgin/iontvuk.stream/chunks.m3u8
-#EXTINF:-1 ,ntv europe
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8
-#EXTINF:-1 ,TVONE
-https://app.ncare.live/live-orgin/tvoneuksni.stream/live-orgin/tvoneuksni.stream/chunks.m3u8
-#EXTINF:-1 ,Hum Tv
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
+#EXTINF:-1 ,Discovering China
+https://ml-pull-hwc.myco.io/CGTN/hls/CGTN_H264-1080p.m3u8?pkg_media=video&pkg_hm=index.m3u8
+#EXTINF:-1 ,nat geo
+https://tvsen6.aynaott.com/natgeo/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 ,Al Jazeera
+https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int_720/index.m3u8
+#EXTINF:-1 ,ifilm
+https://live.presstv.co.uk/hls/ifilmen_4_482/index.m3u8
+#EXTINF:-1 ,Islam Channel Bangla
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/tracks-v1a1/mono.m3u8
 #EXTINF:1 ,As sunnah live
 http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
 #EXTINF:-1 ,Ekushey Television
 https://ekusheyserver.com/etvlivesn.m3u8
 #EXTINF:-1 ,DBC news
 https://drk6xq0vhn.gpcdn.net/hls/dbc_news_720/index.m3u8
-#EXTINF:-1 ,deshi tv
-https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+#EXTINF:-1 ,ntv europe
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8
 #EXTINF:-1 ,travelxp
 https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 ,desh tv
@@ -199,3 +199,5 @@ https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/tracks-v1a1/mono.ts.m3u8
 https://tvsen7.aynaott.com/disney/index.m3u8
 #EXTINF:-1 ,H&C
 https://hncfree-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:0 ,Oman Tv
+https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist_b900000.m3u8
